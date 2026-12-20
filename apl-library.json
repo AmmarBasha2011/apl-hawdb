@@ -1,0 +1,20 @@
+{
+  "name": "hawdb",
+  "package": "hawdb",
+  "version": "1.0.0",
+  "title": "مكتبة hawdb للغة APL",
+  "description": "مكتبة hawdb للغة APL. كلمات عربية للغة APL تلف حزمة hawdb.",
+  "entry": "hawdb_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "hawdb"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "hawdb"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-hawdb"
+}
