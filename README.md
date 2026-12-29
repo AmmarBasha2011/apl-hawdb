@@ -1,3 +1,5 @@
+Last updated: 2026-12-20
+
 # مكتبة hawdb للغة APL
 
 مكتبة hawdb للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `hawdb`.
